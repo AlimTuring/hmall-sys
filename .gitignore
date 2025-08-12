@@ -36,3 +36,15 @@ build/
 
 ### Mac OS ###
 .DS_Store
+
+# 日志文件
+logs/
+*.log
+!important.log
+
+# Spring Boot 默认日志目录
+/logs/
+
+# 应用程序日志
+application.log
+app.log
