@@ -11,6 +11,6 @@ import org.springframework.cloud.openfeign.EnableFeignClients;
 @MapperScan(basePackages = "com.hmall.pay.mapper")
 public class PayApplication {
     public static void main(String[] args) {
-        SpringApplication.run(PayApplication.class);
+        SpringApplication.run(PayApplication.class,args);
     }
 }

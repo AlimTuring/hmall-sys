@@ -11,6 +11,6 @@ import org.springframework.cloud.openfeign.EnableFeignClients;
 @MapperScan(basePackages = "com.hmall.trade.mapper")
 public class TradeApplication {
     public static void main(String[] args) {
-        SpringApplication.run(TradeApplication.class);
+        SpringApplication.run(TradeApplication.class,args);
     }
 }
